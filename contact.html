@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact </title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <header>
+        <h1>Contactez-nous</h1>
+        <nav>
+              <link style="color:rgb(18, 229, 57)"><a style="color:rgb(18, 229, 57)" href="index.html" onclick="toggleMenu();">Accueil</a></li>
+            <link style="color:rgb(13, 217, 236)"><a style="color:rgb(13, 236, 217)" href="produits.html" onclick="toggleMenu();">services</a></li>
+             <link style="color:blue"><a style="color:blue" href="panier.html" onclick="toggleMenu();">panier</a></li>
+            <link style="color:rgb(236, 13, 221)"><a style="color:rgb(236, 13, 214)" href="contact.html" onclick="toggleMenu();">Contact</a></li>
+            <link><a style="color:rgb(20, 13, 12)" href="commande.html" class="btn-reserve"onclick="toggleMenu();">commander</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="formulaire-contact">
+            <h2>Envoyer un message</h2>
+            <form id="form-contact">
+                <label>Nom:</label><br>
+                <input type="text" id="contact-nom" required><br><br>
+
+                <label>Email:</label><br>
+                <input type="email" id="contact-email" required><br><br>
+
+                <label>Sujet:</label><br>
+                <input type="text" id="contact-sujet" required><br><br>
+
+                <label>Message:</label><br>
+                <textarea id="contact-message" required></textarea><br><br>
+
+                <button type="submit">Envoyer</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Tous droits réservés.</p>
+    </footer>
+
+    <script src="scripts/script.js"></script>
+</body>
+</html>
